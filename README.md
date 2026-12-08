@@ -150,6 +150,20 @@ npx playwright install chromium
 node scripts/shots.mjs
 ```
 
+### Quick Testing Checklist
+
+After starting the application, verify the following:
+
+- Navigate through all six screens and ensure they load correctly with sample data.
+- Test voice dictation or text input using the bottom voice dock.
+- Verify that profile updates, skill gaps, and weekly plans are reflected correctly.
+- Test interview answer submission and score generation.
+- Verify that application updates appear correctly on the Departures board.
+- Refresh the browser and confirm that saved progress persists.
+- Test the **Start Fresh** option to ensure all stored data is reset.
+
+**Note:** AI-powered actions require a valid `OPENAI_API_KEY` in `.env.local`.
+
 ## Known limitations and next steps
 
 **Limitations**
